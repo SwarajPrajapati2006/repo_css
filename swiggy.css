@@ -1,0 +1,36 @@
+*{
+    margin: 0%;
+    padding: 0%;
+
+}
+body{
+    height: 100%;
+    width: 100%;
+}
+
+#text{
+    color: blue;}
+    
+
+#logo{
+    display: flex;
+    justify-content:end;
+    align-items: baseline;
+}
+.items{
+    height: 220px;
+    width: 150px;
+    background-color: rgb(255, 253, 253);
+    border-radius: 10px;
+    border-color: black;
+    border: 1px solid;
+    
+}
+#page{
+    display: flex;
+    justify-content:space-around;
+    
+ 
+    align-items: center;
+    
+}
